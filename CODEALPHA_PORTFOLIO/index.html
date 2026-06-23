@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chandra Prakash Yadav | Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+}
+
+.logo{
+    color:#38bdf8;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.hero-content span{
+    color:#38bdf8;
+}
+
+.hero-content p{
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:30px;
+    text-decoration:none;
+    background:#38bdf8;
+    color:#000;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+.btn2{
+    background:white;
+}
+
+.social-icons{
+    margin-top:25px;
+}
+
+.social-icons a{
+    color:white;
+    font-size:28px;
+    margin:0 12px;
+    transition:.3s;
+}
+
+.social-icons a:hover{
+    color:#38bdf8;
+}
+
+section{
+    padding:90px 10%;
+}
+
+h2{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:30px;
+    color:#38bdf8;
+}
+
+#about p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.skill-box{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.skill-box span{
+    background:#1e293b;
+    padding:12px 25px;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.skill-box span:hover{
+    background:#38bdf8;
+    color:black;
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.project:hover{
+    transform:translateY(-8px);
+}
+
+.project h3{
+    margin-bottom:10px;
+    color:#38bdf8;
+}
+
+#contact{
+    text-align:center;
+}
+
+#contact p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+#contact a{
+    color:white;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#020617;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:35px;
+}
+
+.hero-content p{
+    font-size:18px;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:10px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">Chandra Prakash Yadav</h2>
+
+
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+
+
+    <h1>Hello, I'm <span>Chandra Prakash Yadav</span></h1>
+
+    <p id="typing"></p>
+
+    <a href="#projects" class="btn">View Projects</a>
+    <a href="#" class="btn btn2">Download Resume</a>
+
+    <div class="social-icons">
+
+        <a href="https://github.com/chandraprakashy513-cloud" target="_blank">
+            <i class="fab fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/chandra-prakash-yadav-7ba97035a" target="_blank">
+            <i class="fab fa-linkedin"></i>
+        </a>
+
+    </div>
+
+</div>
+
+<div class="project"
+onclick="window.location.href='../Calculator/index.html'">
+
+    <h3>Calculator App</h3>
+    <p>Responsive Calculator using HTML, CSS & JavaScript.</p>
+
+</div>
+
+<div class="project"
+onclick="window.location.href='../Gallery/index.html'">
+
+    <h3>Image Gallery</h3>
+    <p>Advanced Image Gallery with Upload Feature.</p>
+
+</div>
+
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+
+<p>
+    I am Chandra Prakash Yadav, a B.Tech Computer Science Engineering student
+    at United College of Engineering and Research, Prayagraj.
+
+    I am passionate about Frontend Development, Java Programming,
+    Android Development and Modern Web Technologies.
+
+    My goal is to become a professional Software Engineer and create
+    innovative digital solutions that solve real-world problems.
+</p>
+
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skill-box">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Java</span>
+    <span>C Programming</span>
+    <span>Android Studio</span>
+    <span>GitHub</span>
+    <span>Frontend Development</span>
+    <span>Responsive Design</span>
+</div>
+
+
+</section>
+
+<section id="projects">
+
+
+<h2>Projects</h2>
+
+<div class="projects-grid">
+
+    <div class="project">
+        <h3>Calculator App</h3>
+        <p>
+            Responsive calculator built using HTML, CSS and JavaScript.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Image Gallery</h3>
+        <p>
+            Advanced Image Gallery with upload and lightbox functionality.
+        </p>
+    </div>
+
+    <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>
+            Personal portfolio showcasing skills, projects and achievements.
+        </p>
+    </div>
+
+</div>
+
+
+</section>
+
+<section id="contact">
+
+
+<h2>Contact Me</h2>
+
+<p>
+    <i class="fas fa-phone"></i>
+    +91 7897092626
+</p>
+
+<p>
+    <i class="fab fa-github"></i>
+    <a href="https://github.com/chandraprakashy513-cloud" target="_blank">
+        GitHub Profile
+    </a>
+</p>
+
+<p>
+    <i class="fab fa-linkedin"></i>
+    <a href="https://www.linkedin.com/in/chandra-prakash-yadav-7ba97035a" target="_blank">
+        LinkedIn Profile
+    </a>
+</p>
+
+<div class="project"
+onclick="window.open('https://chandraprakashy513-cloud.github.io/CodeAlpha_Calculator/','_blank')">
+
+    <h3>Calculator App</h3>
+    <p>Responsive Calculator using HTML, CSS & JavaScript.</p>
+
+</div>
+
+
+</section>
+
+<footer>
+    <p>© 2026 Chandra Prakash Yadav | All Rights Reserved</p>
+</footer>
+
+<script>
+const text =
+"Frontend Developer | B.Tech CSE Student | Java & Android Developer";
+
+let i = 0;
+
+function typingEffect(){
+    if(i < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typingEffect,80);
+    }
+}
+
+typingEffect();
+</script>
+
+</body>
+</html>
